@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bovet Agri Ventures</title>
+  <meta name="description" content="Bovet Agri Ventures — sustainable farming, produce supply & agribusiness solutions" />
+  <style>
+    :root{--accent:#2b7a3a;--muted:#6b7280;--bg:#f8faf9}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#0f172a; background:var(--bg);}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:54px;height:54px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#7cc57c);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero h1{font-size:34px;margin:0 0 12px}
+    .hero p{color:var(--muted);line-height:1.6}
+    .cta{margin-top:18px}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(15,23,42,0.06)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+    .feature{background:white;padding:16px;border-radius:10px;text-align:center}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
+    .footer{margin-top:38px;padding:22px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    form input, form textarea{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-top:8px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;}.features{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <div style="font-weight:800;">Bovet Agri Ventures</div>
+          <div style="font-size:12px;color:var(--muted);">Sustainable farming & produce supply</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#produce">Produce</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Fresh. Sustainable. Reliable.</h1>
+        <p>At Bovet Agri Ventures we combine modern farming techniques with local knowledge to deliver high-quality produce and agribusiness services across Kenya. From contract farming to cold-chain distribution — we help farms grow and markets thrive.</p>
+        <div class="cta">
+          <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get a quote</button>
+          <a href="#produce" style="margin-left:12px;color:var(--muted);font-weight:700;text-decoration:none">View produce &rarr;</a>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <h3 style="margin:8px 0">Contract Farming</h3>
+            <p style="color:var(--muted);font-size:14px">Partnerships with smallholder farmers to scale production and improve yields.</p>
+          </div>
+          <div class="feature">
+            <h3 style="margin:8px 0">Cold Chain Logistics</h3>
+            <p style="color:var(--muted);font-size:14px">End-to-end transport and storage that preserves freshness from farm to market.</p>
+          </div>
+          <div class="feature">
+            <h3 style="margin:8px 0">Agri Consultancy</h3>
+            <p style="color:var(--muted);font-size:14px">Advisory services on farm planning, soil health, and crop selection.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 8px">Request a callback</h3>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:12px">Leave your details and we'll contact you within one business day.</p>
+        <form id="leadForm" onsubmit="submitForm(event)">
+          <label>Name</label>
+          <input type="text" id="name" required placeholder="Your full name" />
+          <label>Phone</label>
+          <input type="tel" id="phone" required placeholder="+254 7xx xxx xxx" />
+          <label>Message (optional)</label>
+          <textarea id="message" rows="4" placeholder="What can we help you with?"></textarea>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <button class="btn" type="submit">Send</button>
+            <button type="button" style="background:#eef6ef;border-radius:8px;border:none;padding:10px 12px;cursor:pointer;font-weight:700" onclick="document.getElementById('leadForm').reset()">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="about" class="grid">
+      <div class="card">
+        <h3>About Bovet Agri Ventures</h3>
+        <p style="color:var(--muted)">Founded to bridge the gap between smallholder farmers and urban markets, Bovet Agri Ventures focuses on sustainable crop production, post-harvest handling and market linkages. We work with farmers across central Kenya to supply fresh vegetables, fruits and staple crops to retailers and processors.</p>
+      </div>
+      <div class="card">
+        <h3>Our Impact</h3>
+        <ul style="color:var(--muted);padding-left:16px;margin:8px 0">
+          <li>Improved yields through training & inputs</li>
+          <li>Reliable market access for 150+ smallholders</li>
+          <li>Reduced post-harvest losses using cold storage</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="produce">
+      <h2 style="margin-top:28px">Our Produce & Products</h2>
+      <div class="grid">
+        <div class="card">
+          <h4>Fresh Vegetables</h4>
+          <p style="color:var(--muted)">Kale, spinach, sukuma wiki, tomatoes, peppers — harvested and packed to order.</p>
+        </div>
+        <div class="card">
+          <h4>Fruits & Value-add</h4>
+          <p style="color:var(--muted)">Avocados, mangoes, passionfruit plus sorting, packing and ripening services.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" style="margin-top:22px">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h4>Farm Inputs & Training</h4>
+          <p style="color:var(--muted)">Access to quality seeds, trainings on good agricultural practices, and soil testing.</p>
+        </div>
+        <div class="card">
+          <h4>Wholesale Supply</h4>
+          <p style="color:var(--muted)">Daily deliveries to supermarkets, hotels and processors with invoicing and compliance documentation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contact</h2>
+      <div class="grid">
+        <div class="card">
+          <h4>Get in touch</h4>
+          <p style="color:var(--muted)">Email: <a href="mailto:info@bovetagri.co.ke">info@bovetagri.co.ke</a><br/>Phone: +254 7XX XXX XXX<br/>Location: Thika, Kenya</p>
+        </div>
+        <div class="card">
+          <h4>Send a message</h4>
+          <form onsubmit="submitContact(event)">
+            <label>Email</label>
+            <input type="email" id="cemail" required placeholder="you@company.com" />
+            <label>Message</label>
+            <textarea id="cmsg" rows="4" required></textarea>
+            <div style="margin-top:10px"><button class="btn" type="submit">Send message</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>&copy; " + new Date().getFullYear() + " Bovet Agri Ventures</div>
+      <div style="font-size:13px">Designed &middot; Built with care</div>
+    </footer>
+  </div>
+
+  <script>
+    function submitForm(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value;
+      const phone=document.getElementById('phone').value;
+      const message=document.getElementById('message').value;
+      alert('Thanks '+name+"! We'll contact you on "+phone);
+      document.getElementById('leadForm').reset();
+      // TODO: wire this to your backend or a Google Sheet / API
+    }
+
+    function submitContact(e){
+      e.preventDefault();
+      const email=document.getElementById('cemail').value;
+      alert('Message sent — thanks!');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
